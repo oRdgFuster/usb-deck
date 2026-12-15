@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UsbDeck.Server.Tests/UsbDeck.Server.Tests.csproj" />
+  <Project Path="UsbDeck.Server/UsbDeck.Server.csproj" />
+</Solution>

@@ -1,0 +1,21 @@
+# .NET
+bin/
+obj/
+out/
+*.user
+.vs/
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+*.apk
+*.aab
+
+# Sistema
+.DS_Store
+Thumbs.db
